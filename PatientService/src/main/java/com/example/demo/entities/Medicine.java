@@ -27,7 +27,7 @@ import lombok.NoArgsConstructor;
 	    private String time;  // morning / evening / night
 
 	    @ManyToOne
-	    @JoinColumn(name = "medical_record_id")
+	    @JoinColumn(name = "medical_id")
 	    private Medical medicalRecord;
 	}
 
